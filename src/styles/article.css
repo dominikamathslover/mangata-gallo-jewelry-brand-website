@@ -1,0 +1,33 @@
+body{
+    
+    text-align: justify;
+
+}
+
+h2, h3{
+    text-align: center;
+}
+
+p{
+  text-indent: 1rem;
+  
+}
+
+/* h4{
+writing-mode: vertical-rl;
+  text-orientation: upright;
+} */
+    
+h2{
+    transform: rotate(0deg);
+    
+}
+
+h2:hover{
+    transform: skewX(10deg);
+    transition: 5d;
+}
+
+
+
+

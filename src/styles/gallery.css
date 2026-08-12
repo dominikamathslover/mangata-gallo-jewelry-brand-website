@@ -1,0 +1,61 @@
+.gallery img {
+    width: 18vw;
+    height: 18vw;
+    object-fit: cover;  
+    object-position: center; 
+}
+
+.gallery h2{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.gallery img.active {
+    transform: scale(1.25);
+    opacity: 1;
+    position: relative;
+    z-index: 10;
+    
+}
+
+.gallery:has(img.active) img:not(.active) {
+    opacity: 0.6;
+}
+
+figure {
+  display: flex;
+  align-items: center;
+  gap: 2rem; 
+  margin: 0;
+  padding: 0;
+}
+
+figure h3,
+figure ul {
+  display: none;
+  background: #fff;
+  color: #000;
+  position: relative;
+  z-index: 10;
+  margin: 0;
+  padding: 10px 15px;
+}
+
+figure img.active ~ h3,
+figure img.active ~ ul {
+    display: block;
+    list-style: none;
+}
+
+figure:has(img.active) {
+  box-shadow: 5px 5px 0px rgb(204, 173, 94);
+  position: relative;
+  z-index: 10;
+  padding: 3rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+
+
+
