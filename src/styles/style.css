@@ -1,0 +1,112 @@
+body {
+    font-family: 'Playfair Display', serif;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 4%;
+    margin-right: 4%;
+
+}
+
+header{
+    background-color: rgb(204, 173, 94);
+    color: white;
+
+}
+
+footer{
+    color: white;
+    background-color: rgb(38, 44, 44);
+    display: flex;
+}
+
+footer div {
+    flex: 1;
+}
+
+
+nav a {
+  text-decoration: none;  
+  color: inherit;          
+  font-weight: 500;        
+}
+
+nav a:hover {
+  color: black;       
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+    
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+}
+
+#logo {
+    width: 50vw;
+}
+
+.products{
+    width: 30vw;
+}
+
+header > img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 1.5rem;
+    padding-bottom: 0.3rem;
+    
+
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 8%;
+    padding-bottom: 1rem;
+
+}
+
+section{
+    display: flex;
+}
+
+
+section article {
+  flex: 1;
+}
+
+.promotion{
+    margin: 5% 5% 2% 5%;
+    /* margin: 5%; */
+}
+
+#offer > article > h2,p {
+    margin: 4%;
+}
+
+#about > article > h2{
+    margin: 4%;
+}
+
+#logoF{
+    width: 10vw;
+    margin: 1rem;
+}
+
+
+#copyR{
+    text-align: right;
+}
+
+
